@@ -4,6 +4,7 @@ import java.util.InputMismatchException;
 import java.util.Scanner;
 
 /**
+ * Un pequeño recordatorio de cómo usar Scanner para que el usuario pueda enviar datos a nuestro programa.
  *
  * @author Diego Gay Sáez
  */

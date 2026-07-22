@@ -1,8 +1,13 @@
-package unidad03;
+package unidad03.ejemplo02_persona;
 
 /**
- *
+ * <p>
+ *     En el siguiente código se juega con la clase Persona.
+ * </p>
  * @author Diego Gay Sáez
+ * @todo Comenta y descomenta el código que creas oportuno para ver qué ocurre en cada caso.
+ * @todo Cambia las propiedades y métodos de la clase Persona (hazlas privadas, públicas, estáticas, etc.)
+ * para ver su efecto en este código.
  */
 public class MainPersona {
 
@@ -28,8 +33,10 @@ public class MainPersona {
         Un atributo estático (o atributo de clase) puede verse (si es público)
         sin necesidad de instanciar un objeto de esa clase:
         */
-        System.out.println("--->>> " + Persona.EDAD_MINIMA);
-        System.out.println("--->>> " + Persona.ESTATURA_MEDIA);
+        System.out.println("--->>> " + Persona.EDAD_DEFAULT);
+        System.out.println("--->>> " + Persona.ESTATURA_DEFAULT);
+
+        System.out.println("Saludo estándar de cualquier persona:");
         // Lo mismo ocurre con los métodos estáticos:
         Persona.saludar();
 
@@ -38,13 +45,18 @@ public class MainPersona {
         un atributo de la clase:
         */
         Persona pers = new Persona("Pepe", "López Sánchez", 12, 1.90);
-        System.out.println("--->>> " + pers.EDAD_MINIMA);
-        
+        System.out.println("--->>> " + pers.EDAD_DEFAULT);
+
+        System.out.println("Saludo estándar de cualquier persona:");
         pers.saludar();
-//        printDatosPersona(pers);
-//
-//        Persona pers1 = new Persona("Ana", "Jorl Norl", 1.50);
-//        printDatosPersona(pers1);
+
+        System.out.println("Cada persona se presenta indicando alguna parte de su estado (en este caso su nombre:");
+        pers.presentarse();
+
+        printDatosPersona(pers);
+
+        Persona pers1 = new Persona("Ana", "Jorl Norl", 1.50);
+        printDatosPersona(pers1);
 
         System.out.println("El valor absoluto de -7 es = " + Math.abs(-7));
         
