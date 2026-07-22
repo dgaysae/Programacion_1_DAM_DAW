@@ -4,18 +4,33 @@ import java.util.InputMismatchException;
 import java.util.Scanner;
 
 /**
- *
- * @author diego
+ * <p>
+ *     Ejemplo básico de calculadora. Puede realizar operaciones con dos operandos:
+ *     <ul>
+ *         <li>Suma</li>
+ *         <li>Resta</li>
+ *         <li>Multiplicación</li>
+ *         <li>División</li>
+ *     </ul>
+ *     Usará la clase <strong>Scanner</strong> para permitir al usuario enviar datos al programa.
+ * </p>
+ * <p>
+ *     Este ejemplo maneja algo que veremos con más detenimiento en unidades posteriores: las excepciones.
+ * </p>
+ * <p>
+ *     También se usan funciones para dividir el código en módulos y, de esa forma, organizarlo con mayor
+ *     claridad.
+ * </p>
+ * @author Diego Gay Sáez
+ * @todo Mejora la división, para que el resultado sea más preciso (muestre decimales)
+ * @todo Crea y usa el método obtenerDoubleDeTeclado() para permitir números con decimales.
  */
 public class Calculadora {
 
     public static Scanner entradaTeclado = new Scanner(System.in);
 
     public static void main(String[] args) {
-        int iNum1,
-                iNum2,
-                opcion;
-        double dNum1;
+        int iNum1, iNum2, opcion;
 
         opcion = printMenu();
 
@@ -64,6 +79,11 @@ public class Calculadora {
         entradaTeclado.close();
     }
 
+    /**
+     * Muestra por consola el menú de opciones a elegir y devuelve
+     * la opción seleccionada por el usuario.
+     * @return Número de la opción seleccionada.
+     */
     public static int printMenu() {
         int opcion = 0;
 
@@ -82,6 +102,12 @@ public class Calculadora {
         return opcion;
     }
 
+    /**
+     * Usa la clase Scanner para obtener el número entero introducido
+     * por teclado.
+     * Si se introduce otro tipo de dato, devuelve un 0.
+     * @return Número introducido por el usuario
+     */
     public static int obtenerEnteroDeTeclado() {
         int numeroObtenido;
 
@@ -90,21 +116,10 @@ public class Calculadora {
         } catch (InputMismatchException e) {
             numeroObtenido = 0;
         }
+
+        // Limpiamos el canal de entrada del teclado:
         entradaTeclado.nextLine();
 
         return numeroObtenido;
     }
-
-    public static double obtenerDoubleDeTeclado() {
-        double numeroObtenido;
-        try {
-            numeroObtenido = entradaTeclado.nextDouble();
-        } catch (InputMismatchException e) {
-            numeroObtenido = 0;
-        }
-        entradaTeclado.nextLine();
-
-        return numeroObtenido;
-    }
-
 }

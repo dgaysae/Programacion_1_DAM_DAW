@@ -1,15 +1,12 @@
 package unidad02;
 
-
-
 /**
- * Este programaasñl dfkjasñldj fsadflk jñasdf
- * asñd flkjasñdflkjasdf
- * asñdfl kjañsldfjañsldfkjasñflkjasñdf
- * añsldf jkañsldf.
- * 
+ * <p>
+ *     Cualquier estructura (bucles o condicionales) puede interrumpirse usando una instrucción de salto.
+ *     <br>
+ *     En este caso vemos la instrucción continue, que se usa en bucles.
+ * </p>
  * @author Diego Gay Sáez
- * @see Conmutadores
  */
 public class InstruccionesSalto2 {
 

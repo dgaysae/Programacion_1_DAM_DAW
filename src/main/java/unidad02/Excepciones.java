@@ -6,8 +6,14 @@ import java.util.InputMismatchException;
 import java.util.Scanner;
 
 /**
- *
- * @author diego
+ * <p>
+ *     Aunque se verán con más detenimiento en unidades posteriores, esta es una pequeña introducción de cómo
+ *     manejar las excepciones.
+ *     <br>
+ *     Las excepciones son situaciones excepcionales que pueden romper nuestro programa y hacen que se pare
+ *     bruscamente.
+ * </p>
+ * @author Diego Gay Sáez
  */
 public class Excepciones {
 

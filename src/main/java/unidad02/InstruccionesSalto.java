@@ -1,10 +1,12 @@
 package unidad02;
 
-
-
 /**
- *
- * @author diego
+ * <p>
+ *     Cualquier estructura (bucles o condicionales) puede interrumpirse usando una instrucción de salto.
+ *     <br>
+ *     En este caso vemos la instrucción break, que se usa tanto en bucles como en la condicional múltiple switch.
+ * </p>
+ * @author Diego Gay Sáez
  */
 public class InstruccionesSalto {
 

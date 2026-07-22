@@ -5,10 +5,15 @@ package unidad02;
 import java.util.Scanner;
 
 /**
- * Vamos a usar el conmutador "salir" para determinar cuando salimos
- * de un bucle.
- * 
- * @author diego
+ * <p>
+ *     Vamos a usar:
+ *     <ul>
+ *         <li>El contador "contador" para llevar la cuenta de cuántas iteraciones hemos hecho.</li>
+ *         <li>El acumulador "suma" para almacenar la suma de los distintos números.</li>
+ *         <li>El conmutador "salir" para determinar cuando salimos de un bucle.</li>
+ *     </ul>
+ * </p>
+ * @author Diego Gay Sáez
  */
 public class Conmutadores {
 
@@ -28,7 +33,7 @@ public class Conmutadores {
             System.out.printf("Introduzca nº (%d para finalizar):  \n", NUM_FIN);
             numero = entradaTeclado.nextInt();
             //suma = suma + numero;
-            salir = numero == NUM_FIN;
+            salir = (numero == NUM_FIN);
             if (!salir){
                 contador++;
                 suma += numero;

@@ -1,9 +1,16 @@
 package unidad02;
 
-
-
 import java.util.Scanner;
 
+/**
+ * <p>
+ *     El usuario puede comunicarse con nuestro programa para enviarle datos con los que operar.
+ *     <br>
+ *     Una de las formas es usando la clase Scanner, como veremos a continuación.
+ * </p>
+ * @author Diego Gay Sáez
+ * @todo Divide este programa en funciones, a ver qué ocurre...
+ */
 public class EntradasEstandar {
 
     public static void main(String[] args) {
@@ -49,7 +56,5 @@ public class EntradasEstandar {
         numero = entradaTeclado.nextInt();
         
         System.out.println("Has introducido: " + numero);
-
     }
-
 }
