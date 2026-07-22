@@ -7,7 +7,7 @@ package unidad01;
  *     <li>Le sigue el nombre de la variable, que es un identificador en el código para dicho dato.</li>
  * </ol>
  *
- * @author dgs
+ * @author Diego Gay Sáez
  */
 public class DeclararVariables {
 

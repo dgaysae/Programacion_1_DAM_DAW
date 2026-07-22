@@ -7,7 +7,7 @@ package unidad01;
  * Veamos algunos de esos ejemplos. Para ello usaremos el modificador final, que
  * convierte una variable en constante (su valor no se puede modificar).
  *
- * @author dgs
+ * @author Diego Gay Sáez
  */
 public class OperacionesComplejas {
     

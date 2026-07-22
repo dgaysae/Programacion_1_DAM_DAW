@@ -5,7 +5,7 @@ package unidad01;
  * <br/>
  * Desde esa función se llama a dos funciones, pasando a una de ellas la constante 5.
  *
- * @author dgs
+ * @author Diego Gay Sáez
  */
 public class AmbitoVariablesEjemplo01 {
     

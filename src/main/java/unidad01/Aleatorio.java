@@ -11,7 +11,7 @@ import java.util.Scanner;
  *     <li>Desde un valor mínimo (incluido) hasta otro máximo (INCLUIDO)</li>
  * </ol>
  *
- * @author dgs
+ * @author Diego Gay Sáez
  */
 public class Aleatorio {
 

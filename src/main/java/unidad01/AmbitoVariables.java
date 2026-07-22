@@ -4,7 +4,7 @@ package unidad01;
  * Una variable declarada en un bloque de código (entre { y } de una función)
  * puede usarse en cualquier parte de dicho bloque, pero no fuera de él.
  *
- * @author dgs
+ * @author Diego Gay Sáez
  */
 public class AmbitoVariables {
     /**

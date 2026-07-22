@@ -7,3 +7,16 @@ se transforma en un objeto ejecutable mediante la compilación.
 
 Además se comentan aspectos relacionados con la ingeniería de software, los distintos tipos de lenguajes de programación,
 paradigmas y se entra tímidamente en el código Java mediante las variables y constantes.
+
+Esta unidad comienza con [un ejemplo de los elementos básicos](AComenzamos.java) que vamos a usar en adelante: comentarios,
+variables y nuestro amigo System.out.println.
+
+Vamos a entrar en profundidad con el uso de las [variables](DeclararVariables.java) y su [ámbito de aplicación](AmbitoVariables.java), incluyendo 
+algún [ejemplo](AmbitoVariablesEjemplo01.java).
+
+Veremos también algunos operadores para realizar [operaciones aritméticas](OperacionesAritmeticas.java) y otras
+[más complejas](OperacionesComplejas.java).
+
+También aprenderemos a realizar [comparaciones](OperadoresComparacion.java), incluso con [operadores lógicos](OperadoresLogicos.java).
+
+Por último veremos de forma progresiva cómo obtener [números aleatorios](Aleatorio.java) con Java.

@@ -2,7 +2,7 @@ package unidad01;
 
 /**
  *
- * @author diego
+ * @author Diego Gay Sáez
  */
 public class OperacionesAritmeticas {
 

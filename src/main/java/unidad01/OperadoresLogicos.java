@@ -8,7 +8,7 @@ package unidad01;
  *     <li>Si ésta se cumple = true</li>
  *     <li>En caso contrario = false</li>
  * </ul>
- * @author dgs
+ * @author Diego Gay Sáez
  */
 public class OperadoresLogicos {
     

@@ -6,7 +6,7 @@ package unidad01;
  * Se trata de operaciones que comprueban si dos valores son iguales, mayor/menor que el otro,
  * mayor o igual/menor o igual o simplemente distintos.
  *
- * @author dgs
+ * @author Diego Gay Sáez
  */
 public class OperadoresComparacion {
     

@@ -1,5 +1,15 @@
 package unidad01;
 
+/**
+ * <ul>
+ *     <li>Los <strong>comentarios</strong> nos permite relatar aspectos de nuestro código que podrían ser confusos y que sirven para que
+ *     otro programador (incluido nuestro yo futuro) entienda el porqué se hace así.</li>
+ *     <li>Con esa cosa rara <strong>System.out.println</strong> podemos mostrar información por pantalla (consola).</li>
+ *     <li>Tenemos un ejemplo de <strong>variables</strong> con las que podemos guardar piezas de información.</li>
+ *     <li>Conjugamos todo lo anterior para hacer nuestro primer programa básico.</li>
+ * </ul>
+ * @author Diego Gay Sáez
+ */
 public class AComenzamos {
     public static void main(String[] args) {
         // esto es un comentario
