@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 /**
  *
- * @author diego
+ * @author Diego Gay Sáez
  */
 public class MainScanner {
 

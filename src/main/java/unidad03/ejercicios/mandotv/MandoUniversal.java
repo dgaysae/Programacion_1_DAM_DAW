@@ -5,7 +5,7 @@ package unidad03.ejercicios.mandotv;
  * El mando está asociado a una TV sobre la que actuará cada vez que se pulse alguno
  * de sus botones.
  *
- * @author diego
+ * @author Diego Gay Sáez
  */
 public class MandoUniversal {
     private Television tv;

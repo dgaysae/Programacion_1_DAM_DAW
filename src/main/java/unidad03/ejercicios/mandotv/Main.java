@@ -6,7 +6,7 @@ package unidad03.ejercicios.mandotv;
  * Todas esas operaciones pueden hacerse desde la propia Television (tiene métodos públicos que lo permiten) o  desde
  * el mando universal.
  *
- * @author diego
+ * @author Diego Gay Sáez
  */
 public class Main {
     public static void main(String[] args) {

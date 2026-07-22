@@ -5,7 +5,8 @@ package unidad03.ejercicios.linterna;
  * La linterna usa una pila eléctrica que le suministra la energía necesaria
  * para funcionar.
  * Mientras la pila tenga energía, la linterna podrá iluminar.
- * @author diego
+ *
+ * @author Diego Gay Sáez
  */
 public class Linterna {
 

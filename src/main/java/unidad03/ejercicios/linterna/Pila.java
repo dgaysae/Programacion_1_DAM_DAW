@@ -5,7 +5,7 @@ package unidad03.ejercicios.linterna;
  * La pila contiene una cantidad concreta de energía y se la proporcionará
  * a quien se la solicite.
  *
- * @author diego
+ * @author Diego Gay Sáez
  */
 public class Pila {
 

@@ -1,8 +1,8 @@
 package unidad03;
 
 /**
- * 
- * @author diego
+ *
+ * @author Diego Gay Sáez
  */
 public class NumerosAleatorios {
     

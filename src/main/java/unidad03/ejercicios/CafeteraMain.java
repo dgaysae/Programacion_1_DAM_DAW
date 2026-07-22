@@ -1,8 +1,8 @@
 package unidad03.ejercicios;
 
 /**
- * 
- * @author diego
+ *
+ * @author Diego Gay Sáez
  */
 public class CafeteraMain {
     public static void main(String[] args) {

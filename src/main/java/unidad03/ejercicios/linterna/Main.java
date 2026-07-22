@@ -4,7 +4,8 @@ package unidad03.ejercicios.linterna;
  * Este ejercicio hace uso de la composición. En ella, un objeto puede ser atributo de otro.
  * En este caso tenemos un objeto pila que da energía a otro objeto linterna.
  * Cuando la linterna se enciende, le pide energía a la pila para poder iluminar.
- * @author diego
+ *
+ * @author Diego Gay Sáez
  */
 public class Main {
 

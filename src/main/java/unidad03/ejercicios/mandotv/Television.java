@@ -5,7 +5,7 @@ package unidad03.ejercicios.mandotv;
  * Además de su estado (propiedades), permitirá realizar acciones sobre ella (métodos) para cambiar dicho estado: subir
  * o bajar volumen, cambiar de canal, encender o apagar, etc.
  *
- * @author diego
+ * @author Diego Gay Sáez
  */
 public class Television {
 

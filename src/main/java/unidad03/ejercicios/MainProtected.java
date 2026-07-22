@@ -5,7 +5,7 @@ import unidad03.Persona;
 
 /**
  *
- * @author diego
+ * @author Diego Gay Sáez
  */
 public class MainProtected {
     public static void main(String[] args) {

@@ -2,7 +2,7 @@ package unidad03.ejercicios;
 
 /**
  *
- * @author diego
+ * @author Diego Gay Sáez
  */
 public class Cafetera {
     private static final int CAPACIDAD_MINIMA = 350;
