@@ -7,7 +7,7 @@ package unidad01;
  *
  * @author Diego Gay Sáez
  */
-public class AmbitoVariablesEjemplo01 {
+public class _09_AmbitoVariablesEjemplo01 {
     
     public static void main(String[] args) {
         

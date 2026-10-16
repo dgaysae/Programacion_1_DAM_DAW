@@ -4,10 +4,10 @@ package unidad01;
  *
  * @author Diego Gay Sáez
  */
-public class OperacionesAritmeticas {
+public class _03_OperacionesAritmeticas {
 
     /**
-     * Estas variables pueden usarse en toda la clase OperacionesAritmeticas.
+     * Estas variables pueden usarse en toda la clase _03_OperacionesAritmeticas.
      */
     public static int num1 = 5;
     public static int num2 = 7;

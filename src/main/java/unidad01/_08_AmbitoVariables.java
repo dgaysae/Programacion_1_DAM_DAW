@@ -6,10 +6,10 @@ package unidad01;
  *
  * @author Diego Gay Sáez
  */
-public class AmbitoVariables {
+public class _08_AmbitoVariables {
     /**
      * La variable nombre puede usarse en cualquier parte dentro
-     * de las llaves de la clase AmbitoVariables.
+     * de las llaves de la clase _08_AmbitoVariables.
      */
     public static String nombre = "Anselmo";
 

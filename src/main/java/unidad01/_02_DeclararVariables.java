@@ -9,7 +9,7 @@ package unidad01;
  *
  * @author Diego Gay Sáez
  */
-public class DeclararVariables {
+public class _02_DeclararVariables {
 
     public static void main(String[] args) {
 

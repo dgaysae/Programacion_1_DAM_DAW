@@ -1,7 +1,5 @@
 package unidad01;
 
-import java.util.Scanner;
-
 /**
  * Cómo calcular un valor aleatorio usando las funcionalidades que ofrece la clase Math.
  * <br/>
@@ -13,7 +11,7 @@ import java.util.Scanner;
  *
  * @author Diego Gay Sáez
  */
-public class Aleatorio {
+public class _07_Aleatorio {
 
     public static void main(String[] args) {
         int max = 27;

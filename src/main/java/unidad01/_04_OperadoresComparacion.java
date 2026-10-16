@@ -8,7 +8,7 @@ package unidad01;
  *
  * @author Diego Gay Sáez
  */
-public class OperadoresComparacion {
+public class _04_OperadoresComparacion {
     
     public static void main(String[] args) {
 

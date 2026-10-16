@@ -9,7 +9,7 @@ package unidad01;
  *
  * @author Diego Gay Sáez
  */
-public class OperacionesComplejas {
+public class _06_OperacionesComplejas {
     
     /*
     Usaremos los métodos de la clase Math.

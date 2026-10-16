@@ -20,3 +20,11 @@ Veremos también algunos operadores para realizar [operaciones aritméticas](Ope
 También aprenderemos a realizar [comparaciones](OperadoresComparacion.java), incluso con [operadores lógicos](OperadoresLogicos.java).
 
 Por último veremos de forma progresiva cómo obtener [números aleatorios](Aleatorio.java) con Java.
+
+## ¡Importante!
+Quienes tengan algo de experiencia verán que la nomenclatura de los nombres de las clases
+en esta unidad no es el adecuado.
+
+En estos momentos, al comienzo, se usan simplemente para que quien estudie esta materia
+pueda hacerlo de forma ordenada y, más adelante, se usará el formato que indican las buenas
+prácticas en Java.

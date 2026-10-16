@@ -1,6 +1,6 @@
 package unidad01;
 
-public class TiposDeDatos {
+public class _01_TiposDeDatos {
     
     public static void main(String[] args) {
         int numero1 = 7;

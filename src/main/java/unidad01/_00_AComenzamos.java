@@ -10,7 +10,7 @@ package unidad01;
  * </ul>
  * @author Diego Gay Sáez
  */
-public class AComenzamos {
+public class _00_AComenzamos {
     public static void main(String[] args) {
         // esto es un comentario
 

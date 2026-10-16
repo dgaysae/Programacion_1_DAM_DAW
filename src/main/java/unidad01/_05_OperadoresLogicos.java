@@ -10,7 +10,7 @@ package unidad01;
  * </ul>
  * @author Diego Gay Sáez
  */
-public class OperadoresLogicos {
+public class _05_OperadoresLogicos {
     
     public static void main(String[] args) {
         boolean tieneCarnetDeConducir = true;
