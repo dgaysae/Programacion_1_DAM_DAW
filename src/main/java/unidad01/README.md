@@ -22,9 +22,9 @@ También aprenderemos a realizar [comparaciones](OperadoresComparacion.java), in
 Por último veremos de forma progresiva cómo obtener [números aleatorios](Aleatorio.java) con Java.
 
 ## ¡Importante!
-Quienes tengan algo de experiencia verán que la nomenclatura de los nombres de las clases
-en esta unidad no es el adecuado.
+Quienes tengan algo de experiencia verán que la nomenclatura de **los nombres de las clases
+en esta unidad no es el adecuado**. Los motivos son muy simples:
 
-En estos momentos, al comienzo, se usan simplemente para que quien estudie esta materia
-pueda hacerlo de forma ordenada y, más adelante, se usará el formato que indican las buenas
-prácticas en Java.
+- Estamos empezando el curso. Ahora mismo el alumnado no sabe qué es una clase ni un objeto.
+- Estos nombres se usan simplemente para mostrar un orden. Podría hacerse en distintos paquetes, pero tampoco se ha estudiado qué es un paquete.
+- Más adelante, cuando lleguemos a las clases, se usará el formato que indican las buenas prácticas en Java.
