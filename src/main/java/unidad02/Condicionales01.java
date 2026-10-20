@@ -1,5 +1,7 @@
 package unidad02;
 
+import java.util.Scanner;
+
 /**
  * <p>
  *     En este caso vemos las tres formas de usar la sentencia IF:
@@ -16,8 +18,9 @@ package unidad02;
 public class Condicionales01 {
 
     public static void main(String[] args) {
-
-        int edadPersona = 19;
+        Scanner leerTeclado = new Scanner(System.in);
+        System.out.println("Indica una edad: ");
+        int edadPersona = leerTeclado.nextInt();
 
         /*
         Versión 1 - Condicional simple (if)
@@ -80,6 +83,8 @@ public class Condicionales01 {
         }
 
         System.out.println("Fin de las comprobaciones");
+
+        leerTeclado.close();
     }
 
 }
