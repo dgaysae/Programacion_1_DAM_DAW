@@ -10,7 +10,7 @@ import java.util.Scanner;
  * @author diego
  * @version 1.0
  */
-public class CandidatosPuestoTrabajo_v2 {
+public class CandidatosPuestoTrabajoV2 {
     // Número mínimo de títulos exigidos para pasar a la entrevista.
     public static final int TITULOS_MINIMOS = 2;
 
