@@ -37,12 +37,12 @@ public class Excepciones {
             division = numero1 / numero2;
             hayErrores = false;
         } catch (ArithmeticException e) {
-            System.out.println("ERROR! La operación no se puede realizar.");
-            System.out.println("El error es: " + e.getMessage());
+            System.out.println("ERROR! No se ha realizado la operación.");
+            System.out.println("Motivo: " + e.getMessage());
             //e.printStackTrace();
         } catch (InputMismatchException e) {
-            System.out.println("ERROR! El valor introducido debe ser un número entero.");
-            System.out.println("El error es: " + e.getMessage());
+            System.out.println("ERROR! Debe introducir números enteros.");
+            System.out.println("Motivo: " + e.getMessage());
             //e.printStackTrace();
         } catch (Exception e) {
             System.out.println("Error genérico!!!!!!!!!!");
@@ -51,10 +51,9 @@ public class Excepciones {
                 System.out.println("División = " + division);
             }
             else {
-                System.out.println("La operación no ha podido realizarse.");
+                System.out.println("Operación abortada!");
             }
         }
         entradaTeclado.close();
     }
-
 }
