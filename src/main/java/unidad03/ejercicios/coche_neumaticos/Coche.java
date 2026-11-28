@@ -1,4 +1,4 @@
-package unidad03.ejercicios;
+package unidad03.ejercicios.coche_neumaticos;
 
 /**
  *

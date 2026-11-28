@@ -1,6 +1,6 @@
 package unidad05.ejercicios.ejercicioAnterior;
 
-import unidad03.ejercicios.Neumatico;
+import unidad03.ejercicios.coche_neumaticos.Neumatico;
 
 /**
  * Retomamos el ejemplo de la unidad 3, esta vez usando un enum para
