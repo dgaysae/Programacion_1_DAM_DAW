@@ -1,6 +1,9 @@
 package unidad03.ejercicios.cafetera;
 
 /**
+ * Veamos cómo se comporta la {@link Cafetera} al cambiar su depósito de agua y añadir
+ * agua, comprobando que si nos pasamos en la cantidad, el agua que queda en la cafetera
+ * es la que cabe en el depósito.
  *
  * @author Diego Gay Sáez
  */
