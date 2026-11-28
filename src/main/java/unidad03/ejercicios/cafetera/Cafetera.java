@@ -1,6 +1,7 @@
 package unidad03.ejercicios.cafetera;
 
 /**
+ * Representamos aquí cómo van a ser los objetos de tipo Cafetera.
  *
  * @author Diego Gay Sáez
  */
@@ -15,7 +16,9 @@ public class Cafetera {
     
     public Cafetera(String marca,
             int capacidadDepositoAgua) {
-        this.marca = marca;
+        if (marca == null){
+            this.marca = "MarcaBlanca";
+        }
         this.capacidadDepositoAgua = capacidadDepositoAgua;
     }
     
@@ -45,7 +48,10 @@ public class Cafetera {
     
     public void setCapacidadDepositoAgua(int nuevaCapacidad) {
         if (nuevaCapacidad >= CAPACIDAD_MINIMA){
+            System.out.println("Se ha cambiado el depósito de la cafetera.");
+            System.out.print("Tenía una capacidad de " + capacidadDepositoAgua + " ml");
             capacidadDepositoAgua = nuevaCapacidad;
+            System.out.println(" y ahora tiene una nueva capacidad de " + capacidadDepositoAgua + " ml");
         }
         else {
             System.out.printf("ERROR! La capacidad mínima es de %d ml %n",
