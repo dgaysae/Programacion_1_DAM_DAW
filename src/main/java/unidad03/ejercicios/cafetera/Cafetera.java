@@ -6,22 +6,50 @@ package unidad03.ejercicios.cafetera;
  * @author Diego Gay Sáez
  */
 public class Cafetera {
+    /**
+     * Valor por defecto de un depósito estándar.
+     */
     private static final int CAPACIDAD_MINIMA = 350;
-    
+
+    /**
+     * Marca de la cafetera.
+     */
     private String marca;
+
+    /**
+     * Indica la capacidad del depósito. Cuánta agua le cabe.
+     */
     private int capacidadDepositoAgua;
+
+    /**
+     * Representa la cantidad de agua que hay en el depósito.
+     */
     private int cantidadAguaDeposito = 0;
+
+    /**
+     * Indica si se ha puesto café en el filtro.
+     */
     private boolean hayCafe = false;
+
+    /**
+     * Se comprueba si hay posos de café.
+     */
     private boolean hayPosos = false;
-    
-    public Cafetera(String marca,
-            int capacidadDepositoAgua) {
+
+
+    public Cafetera(String marca, int capacidadDepositoAgua) {
         if (marca == null){
             this.marca = "MarcaBlanca";
         }
         this.capacidadDepositoAgua = capacidadDepositoAgua;
     }
-    
+
+    /**
+     * Crea una cafetera con la capacidad mínima estándar.
+     * Se reutiliza el constructor anterior. Así no se repite código y se usa la misma
+     * lógica del anterior.
+     * @param marca
+     */
     public Cafetera(String marca) {
         this(marca, CAPACIDAD_MINIMA);
     }
