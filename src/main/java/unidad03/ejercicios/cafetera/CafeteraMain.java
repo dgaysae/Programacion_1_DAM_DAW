@@ -5,6 +5,8 @@ package unidad03.ejercicios.cafetera;
  * agua, comprobando que si nos pasamos en la cantidad, el agua que queda en la cafetera
  * es la que cabe en el depósito.
  *
+ * Puedes hacer cambios en el código para hacer tus propias pruebas.
+ *
  * @author Diego Gay Sáez
  */
 public class CafeteraMain {
