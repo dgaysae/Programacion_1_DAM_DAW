@@ -59,7 +59,14 @@ public class Cafetera {
             System.out.println("No se ha cambiado el depósito.");
         }
     }
-    
+
+    /**
+     * Añade agua al depósito de la cafetera. Este método realmente es un setter, que permite
+     * introducir tanta agua como quepa en el depósito. Si se intenta introducir más de l
+     * que cabe, se queda con la cantidad justa del depósito.
+     *
+     * @param cantidadAgua
+     */
     public void aniadirAgua(int cantidadAgua) {
         cantidadAguaDeposito += cantidadAgua;
         if (cantidadAguaDeposito > capacidadDepositoAgua) {
