@@ -32,7 +32,7 @@ public class Cafetera {
     private boolean hayCafe = false;
 
     /**
-     * Se comprueba si hay posos de café.
+     * Se comprueba si hay posos, café usado ya.
      */
     private boolean hayPosos = false;
 
@@ -69,11 +69,16 @@ public class Cafetera {
     public boolean hayCafe() {
         return hayCafe;
     }
-    
+
+    /**
+     * Indica si hay café usado (posos) en el filtro.
+     * @return
+     */
     public boolean hayPosos() {
         return hayPosos;
     }
-    
+
+
     public void setCapacidadDepositoAgua(int nuevaCapacidad) {
         if (nuevaCapacidad >= CAPACIDAD_MINIMA){
             System.out.println("Se ha cambiado el depósito de la cafetera.");
@@ -110,7 +115,10 @@ public class Cafetera {
             System.out.println("No hay posos en la cazoleta");
         }
     }
-    
+
+    /**
+     * Este método añade el café (hayCafe se pone a true) solo si no hay café (sin usar) ni posos (café usado).
+     */
     public void ponerCafe() {
         if (!hayCafe && !hayPosos) {
             hayCafe = true;
