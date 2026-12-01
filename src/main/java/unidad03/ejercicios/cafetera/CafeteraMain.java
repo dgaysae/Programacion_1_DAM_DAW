@@ -12,7 +12,7 @@ package unidad03.ejercicios.cafetera;
 public class CafeteraMain {
     public static void main(String[] args) {
         Cafetera cafetera1 = new Cafetera("Rowenta");
-        System.out.println("Marca: " + cafetera1.getMarca());
+        System.out.publicrintln("Marca: " + cafetera1.getMarca());
         System.out.println("Capacidad: " + cafetera1.getCapacidadDepositoAgua());
 
         System.out.println();
