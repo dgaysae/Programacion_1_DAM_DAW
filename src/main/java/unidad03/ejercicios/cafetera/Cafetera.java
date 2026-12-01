@@ -78,7 +78,13 @@ public class Cafetera {
         return hayPosos;
     }
 
-
+    /**
+     * Establece el volumen o capacidad del depósito de la cafetera.
+     * Es como si le cambiáramos el depósito por otro de distinto tamaño. Pero debe tener,
+     * como mínimo, la capacidad mínima estándar o de lo contrario no se hará el cambio.
+     *
+     * @param nuevaCapacidad Capacidad del nuevo depósito.
+     */
     public void setCapacidadDepositoAgua(int nuevaCapacidad) {
         if (nuevaCapacidad >= CAPACIDAD_MINIMA){
             System.out.println("Se ha cambiado el depósito de la cafetera.");
